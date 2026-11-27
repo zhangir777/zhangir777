@@ -18,7 +18,7 @@ Python developer: web scraping, Telegram bots, business automation.
 - [ai-faq-bot](https://github.com/zhangir777/ai-faq-bot): AI Telegram bot that answers from a company FAQ and collects leads to Excel (EN/RU/KZ)
 - [business-automation-kit](https://github.com/zhangir777/business-automation-kit): lead form, Google Sheets, Telegram, reports
 - [rag-pdf-bot](https://github.com/zhangir777/rag-pdf-bot): Telegram bot that answers questions about a PDF and shows the source pages ([try it](https://t.me/zhangirragdemobot))
-- [listings-monitor-bot](https://github.com/zhangir777/listings-monitor-bot): watches Krisha.kz searches and sends new listings to Telegram ([try it](https://t.me/zhangir_monitor_bot))
+- [listings-monitor-bot](https://github.com/zhangir777/listings-monitor-bot): watches Craigslist and Krisha.kz searches and sends new listings to Telegram ([try it](https://t.me/zhangir_monitor_bot))
 - [budget-bot](https://github.com/zhangir777/budget-bot): budget tracker bot, one-line entries, monthly limit, Excel export ([try it](https://t.me/zhangir_budget_bot))
 - [excel-data-cleanup](https://github.com/zhangir777/excel-data-cleanup): messy CSV/Excel export to a clean Excel report with summary and chart
 - [sales-profit-dashboard](https://github.com/zhangir777/sales-profit-dashboard): orders + ad spend exports to a profit dashboard ([live demo](https://zhangir777.github.io/sales-profit-dashboard/))
